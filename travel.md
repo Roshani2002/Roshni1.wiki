@@ -31,3 +31,8 @@
 |2|navi mumbai|tuesday|
 |3|thane|wednesday|
 |4|airoli|thursday|
+
+
+
+
+![temple](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Mumbadevi_temple.jpg/330px-Mumbadevi_temple.jpg)
